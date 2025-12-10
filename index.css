@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Zero Fake Dark Theme - Base */
+    --background: 0 0% 2%;
+    --foreground: 0 0% 100%;
+
+    /* Surfaces */
+    --card: 0 0% 4.3%;
+    --card-foreground: 0 0% 100%;
+    --surface-elevated: 0 0% 7.8%;
+    
+    --popover: 0 0% 4.3%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Primary - Neon Teal */
+    --primary: 170 100% 45%;
+    --primary-foreground: 0 0% 2%;
+    --primary-hover: 170 100% 38%;
+    
+    /* Secondary - Electric Blue */
+    --secondary: 199 100% 59%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 199 100% 50%;
+
+    /* Text colors */
+    --text-primary: 0 0% 100%;
+    --text-body: 0 0% 81%;
+    --text-muted: 0 0% 60%;
+
+    /* Muted */
+    --muted: 0 0% 7.8%;
+    --muted-foreground: 0 0% 60%;
+
+    /* Accent */
+    --accent: 170 100% 45%;
+    --accent-foreground: 0 0% 2%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 170 100% 45%;
+
+    --radius: 0.5rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(170 100% 45%), hsl(199 100% 59%));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(170 100% 45% / 0.15), transparent 70%);
+    
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(170 100% 45% / 0.3);
+    --shadow-elevated: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-text-primary;
+  }
+
+  p {
+    @apply text-text-body;
+  }
+}
